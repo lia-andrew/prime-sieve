@@ -1,0 +1,11 @@
+### Build Directory ###
+build/
+
+### JetBrains ###
+.idea/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
